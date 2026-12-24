@@ -1,2 +1,19 @@
-# p6-reports
-Progress report from a Primavera P6 XER file, in the browser, offline
+# تقارير المشاريع من ملف XER
+
+تقرير تقدم كامل من ملف Primavera P6 (XER)، من غير ما تفتح Primavera.
+
+**[افتح الأداة](https://islamfathy72-code.github.io/p6-reports/)**
+
+1. حط ملف التحديث XER.
+2. حط ملف الـ Baseline.
+3. اكتب اسم المشروع ودوس «اعمل التقرير».
+
+التقرير ينزل PowerPoint أو Excel أو PDF.
+
+- **أوفلاين:** دوس «نزّل الأداة» في الصفحة، وافتح الملف من المتصفح.
+- **ملفاتك:** بتتقرا على جهازك ومش بتترفع على أي سيرفر.
+- **للتجربة:** `demo-update.xer` و `demo-baseline.xer` لمشروع تجريبي.
+
+الأداة بتلخّص الجدول. إعداد الجدول ومراجعته شغل مهندس التخطيط.
+
+Islam Fathy, Planning & Project Controls
